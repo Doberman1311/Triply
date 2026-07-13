@@ -1,0 +1,1 @@
+Kw1: INSERT INTO `klienci`( `Login`, `Haslo`, `Email`, `numer_telefonu`, `id_wycieczki`) VALUES ('[value-1]','[value-2]','[value-3]','[value-4]','[value-5]','[value-6]')

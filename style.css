@@ -1,0 +1,922 @@
+* {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(240, 240, 240);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 40px;
+}
+
+.nagluwekLewy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nagluwekLewy img {
+    height: 70px;
+    width: 70px;
+}
+
+.nagluwekLewy h3 {
+    color: rgb(35, 167, 167);
+    font-size: 150%;
+    margin-top: -10px;
+}
+
+.nagluwekLewy p {
+    padding-top: 20px;
+    margin-left: -75px;
+}
+
+.nagluwekSrodkowy {
+    gap: 20px;
+}
+
+.nagluwekSrodkowy a {
+    color: black;
+    text-decoration: none;
+    font-size: 30px;
+    padding: 20px;
+}
+
+.nagluwekSrodkowy a:hover {
+    color: rgb(35, 167, 167);
+}
+
+.nagluwekPrawy {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.nagluwekPrawy img {
+    width: 50px;
+    height: 50px;
+}
+
+.nagluwekPrawy input[type="button"] {
+    background-color: rgb(35, 167, 167);
+    color: white;
+    border: none;
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+    transition: 0.1s;
+}
+
+.nagluwekPrawy input[type="button"]:active {
+    transform: scale(0.95);
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.baner {
+    width: 100%;
+    height: 700px;
+    background-image: url(img/hero.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+.lewyBaner {
+    float: left;
+    margin-left: 100px;
+    width: 50%;
+}
+
+.text {
+    width: 500px;
+    height: 30%;
+    background-color: white;
+    border-radius: 20px;
+    color: rgb(35, 167, 167);
+    text-align: center;
+    font-size: 30px;
+    margin-top: 150px;
+    display: flex;
+    padding-left: 20px;
+}
+
+.text img {
+    width: 20px;
+    height: 20px;
+    padding-right: 10px;
+    padding-top: 12px;
+}
+
+.gura {
+    font-size: 70px;
+    margin-top: -13px;
+}
+
+.dul {
+    font-size: 70px;
+    color: rgb(35, 167, 167);
+    margin-top: -15px;
+    padding-top: -20px;
+}
+
+.lewyBaner p {
+    font-size: 30px;
+    width: 700px;
+    margin-top: -20px;
+}
+
+.lewyBaner input[type="button"] {
+    border-radius: 20px;
+    width: 230px;
+    margin: 10px;
+    height: 50px;
+    float: left;
+    border: none;
+    transition: 0.1s;
+}
+
+.lewyBaner input[type="button"]:active {
+    scale: calc(0.95);
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.przyciskZnajdz {
+    background-color: rgb(35, 167, 167);
+    color: white;
+    font-size: 20px;
+}
+
+.przyciskKonsultant {
+    background-color: white;
+    color: black;
+    font-size: 20px;
+}
+
+.prawyBaner {
+    float: right;
+}
+
+.formularz {
+    margin-top: 100px;
+    width: 600px;
+    height: 500px;
+    margin-right: 200px;
+
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.dane {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    height: 90px;
+
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+}
+
+.samolot1,
+.hotele1,
+.bilety1 {
+    width: 180px;
+    height: 70px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.samolot1 img,
+.hotele1 img,
+.bilety1 img {
+    width: 24px;
+    height: 24px;
+}
+
+.samolot1 p,
+.hotele1 p,
+.bilety1 p {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+}
+
+.hotele,
+.bilety {
+    display: none;
+}
+
+
+.hotele1,
+.bilety1 {
+    color: #333;
+}
+
+.typy {
+    background: rgb(255, 255, 255);
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    padding-top: 10px;
+}
+
+.logowanie {
+    display: flex;
+    width: 50%;
+    height: 500px;
+    margin: 50px auto;
+}
+
+.lindDoRejestracji,
+.linkDoLogowania {
+    color: #747272;
+}
+.linkDoLogowania {
+    padding-left: 150px;
+}
+
+.lindDoRejestracji a,
+.linkDoLogowania a{
+    color: #747272;
+}
+
+.login p {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.emailLogin {
+    padding-right: 390px;
+    margin-top: 20px;
+}
+
+.haslo {
+    padding-right: 500px;
+    margin-top: 20px;
+}
+
+.rejestr p:not(:first-child) {
+    margin-top: 20px;
+}
+
+.rejestracja {
+    width: 50%;
+    height: 600px;
+    margin: 50px auto;
+}
+
+.rejestr p {
+    font-weight: bold;
+    align-self: flex-start;
+    margin: 10px 0 3px;
+    gap: 0;
+}
+
+.rejestr input,
+.login input {
+    margin: 0 0 10px 0;
+}
+
+.rejestracjaLeft,
+.logowanieLeft {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    color: rgb(255, 255, 255);
+    background-image: url(img/fotoLog.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-top-left-radius: 15px;
+    /*  */
+}
+
+.rejestracjaLeft h2,
+.logowanieLeft h2 {
+    padding-left: 20px;
+    padding-top: 40px;
+}
+
+/*  */
+
+.rejestr,
+.login {
+    flex: 3;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-top-right-radius: 15px;
+}
+
+.rejestr form,
+.login form {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+}
+
+.rejestr p,
+.login p {
+    margin: 10px 0 3px;
+    font-weight: bold;
+}
+
+.rejestr input,
+.login input {
+    margin: 0 0 10px 0;
+    width: 550px;
+    height: 50px;
+
+    padding-left: 20px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    padding-left: 15px;
+    font-size: 16px;
+    
+}
+
+.typy input[type="text"],
+.hotele input[type="text"],
+.hotele input[type="number"],
+.bilety input[type="text"],
+.bilety input[type="date"]
+
+/* .rejestr input[type="text"],
+.rejestr input[type="tel"],
+.rejestr input[type="email"],
+.login input[type="password"],
+.login input[type="text"]*/
+    {
+    width: 550px;
+    height: 50px;
+
+    margin: 8px 0;
+    padding-left: 20px;
+
+    border: 1px solid #ddd;
+    border-radius: 10px;
+
+    padding-left: 15px;
+    font-size: 16px;
+}
+
+.typy input[type="text"]:focus,
+.hotele input[type="text"]:focus,
+.hotele input[type="number"]:focus,
+.bilety input[type="text"]:focus,
+.bilety input[type="date"]:focus .login input[type="text"]:focus,
+.rejestr input[type="tel"]:focus,
+.rejestr input[type="email"]:focus,
+.login input[type="password"]:focus,
+.login input[type="text"]:focus {
+    outline: none;
+    border-color: rgb(35, 167, 167);
+
+}
+
+.przycisk {
+    width: 550px;
+    height: 55px;
+
+    margin-top: 10px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: rgb(35, 167, 167);
+    color: white;
+
+    font-size: 18px;
+    cursor: pointer;
+
+    transition: 0.1s;
+}
+
+.przycisk:active {
+    scale: calc(0.95);
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.pionek {
+    margin-top: 40px;
+    height: 13px;
+    border: solid 2px rgb(35, 167, 167);
+}
+
+.nagluwekContent {
+    display: flex;
+    margin-left: 70px;
+}
+
+.nagluwekContent h2 {
+    font-size: 200%;
+    margin-left: 5px;
+}
+
+.kierunki {
+    display: flex;
+    margin-left: 70px;
+}
+
+.maldiwyBox {
+    width: 22%;
+    height: 300px;
+    background-image: url(img/maldiwy/maldiwy1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 15px;
+}
+
+.dol {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+
+.maldiwyBox h2,
+.maldiwyBox h3,
+.grecjaBox h2,
+.grecjaBox h3,
+.arabiaSaudyjskaBox h2,
+.arabiaSaudyjskaBox h3,
+.baliBox h2,
+.baliBox h3 {
+    margin: 0;
+}
+
+.strzalka1,
+.strzalka2,
+.strzalka3,
+.strzalka4 {
+    width: 40px;
+    height: 40px;
+    background-color: white;
+    color: rgb(35, 167, 167);
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: 15px;
+    margin-bottom: 15px;
+    font-size: 20px;
+    transition: 0.1s;
+}
+
+.strzalka:active {
+    scale: calc(0.95);
+    box-shadow: inset 2px 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.grecjaBox {
+    width: 22%;
+    height: 300px;
+    background-image: url(img/grecja/grecja1.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 15px;
+    margin-left: 30px;
+}
+
+.arabiaSaudyjskaBox {
+    width: 22%;
+    height: 300px;
+    background-image: url(img/arabia/arabia1.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 15px;
+    margin-left: 30px;
+}
+
+.baliBox {
+    width: 22%;
+    height: 300px;
+    background-image: url(img/bali/bali2.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    border-radius: 20px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-left: 15px;
+    margin-left: 30px;
+}
+
+.my {
+    display: flex;
+    justify-content: space-around;
+    margin-left: 10px;
+}
+
+.naszeKierunki,
+.ceny,
+.niezawiedni,
+.saport {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    width: 20%;
+    background-color: white;
+    border-radius: 20px;
+    height: 100px;
+    transition: 0.1s;
+
+}
+
+.naszeKierunki:hover,
+.ceny:hover,
+.niezawiedni:hover,
+.saport:hover {
+    scale: calc(1.20);
+}
+
+.my img {
+    background-color: rgb(35, 167, 167);
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    margin-left: 50px;
+}
+
+.text1 {
+    display: flex;
+    flex-direction: column;
+}
+
+.text1 h3,
+.text1 p {
+    margin: 0;
+}
+
+.nagluwekContent1 {
+    display: flex;
+    margin-left: 70px;
+}
+
+.nagluwekContent1 h2 {
+    font-size: 200%;
+    margin-left: 5px;
+}
+
+.pionek1 {
+    /* width: 1px; */
+    height: 14px;
+    border: 2px solid rgb(35, 167, 167);
+    background-color: rgb(35, 167, 167);
+    margin-top: 45px;
+}
+
+.kierunkiRabaty {
+    display: flex;
+    margin-left: 70px;
+    gap: 20px;
+}
+
+.turcjaBox,
+.tajlandBox,
+.chriLankaBox,
+.wietnamBox {
+    width: 23%;
+    background-color: white;
+    border-radius: 20px;
+    height: 400px;
+    margin-left: 5px;
+    transition: 0.1s;
+}
+
+.turcjaBox:hover,
+.tajlandBox:hover,
+.chriLankaBox:hover,
+.wietnamBox:hover {
+    scale: calc(1.05);
+}
+
+.kierunkiRabaty h3 {
+    color: rgb(35, 167, 167);
+}
+
+.zdjecieTurcja {
+    background-image: url(img/turcja/turcja1.png);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+}
+
+.zdjecieTajland {
+    background-image: url(img/tajland/tajland-1.jpg);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+}
+
+.zdjecieShriLanka {
+    background-image: url(img/chrilanka/shriLanka.png);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+}
+
+.zdjecieWietnam {
+    background-image: url(img/wietnam/wietnam.png);
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    border-top-left-radius: 20px;
+    border-top-right-radius: 20px;
+    position: relative;
+}
+
+.cenaByla {
+    text-decoration: line-through;
+    color: grey;
+    padding-right: 100px;
+}
+
+.dol1 {
+    margin-top: auto;
+    display: flex;
+    justify-content: space-between;
+}
+
+.dol1 h3,
+.cenaByla {
+    margin: 0;
+}
+
+.opis {
+    position: relative;
+    bottom: 15px;
+    left: 15px;
+}
+
+.rabat1 {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: orange;
+    color: white;
+    border-radius: 50%;
+    padding: 10px;
+}
+
+.pionek2 {
+    height: 14px;
+    border: 2px solid rgb(35, 167, 167);
+    background-color: rgb(35, 167, 167);
+    margin-top: 40px;
+}
+
+.klienci {
+    display: flex;
+}
+
+.gura {
+    width: 30%;
+    display: flex;
+    align-items: center;
+    background-color: white;
+    margin-left: 50px;
+    border-radius: 20px;
+    transition: 0.1s;
+}
+
+.gura:hover {
+    scale: calc(1.05);
+}
+
+.anna img,
+.wiktor img,
+.maria img {
+    width: 100px;
+    height: 100px;
+    margin-left: 30px;
+    margin-top: -60px;
+}
+
+.infoAnna h4,
+.infoAnna p,
+.infoWiktor h4,
+.infoWiktor p,
+.infoMaria h4,
+.infoMaria p {
+    font-size: 1rem;
+    margin-left: 10px;
+}
+
+.infoAnna h4,
+.infoWiktor h4,
+.infoMaria h4 {
+    padding-top: 20px;
+}
+
+.infoAnna p,
+.infoWiktor p,
+.infoMaria p {
+    margin-top: -10px;
+}
+
+.infoAnna img,
+.infoWiktor img,
+.infoMaria img {
+    width: 100px;
+    margin-top: -50px;
+    margin-left: 10px;
+    height: auto;
+}
+
+.opinia {
+    font-size: 1rem;
+    margin-left: -100px;
+}
+
+.wycieczki {
+    width: 90%;
+    height: 200px;
+    margin-left: 70px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+    border-radius: 20px;
+    background-color: rgb(35, 167, 167);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.lewyWycieczki {
+    color: white;
+    padding-left: 30px;
+    font-size: 150%;
+    width: 30%;
+}
+
+.prawyWycieczki {
+    padding-right: 30px;
+}
+
+.prawyWycieczki input[type="button"] {
+    width: 300px;
+    height: 50px;
+    border: none;
+    border-radius: 20px;
+    background: white;
+    color: rgb(35, 167, 167);
+    font-size: 1.5rem;
+    cursor: pointer;
+    transition: 0.1s;
+}
+
+.prawyWycieczki input[type="button"]:active {
+    transform: scale(0.95);
+}
+
+footer {
+    display: flex;
+    background-color: rgb(35, 167, 167);
+    height: 300px;
+    color: white;
+}
+
+footer a {
+    text-decoration: none;
+    color: white;
+}
+
+.lewySektor img {
+    width: 100px;
+    height: 100px;
+}
+
+.lewySektor {
+    float: left;
+}
+
+.prawySektor {
+    margin-left: 20px;
+}
+
+.lewaStopka {
+    width: 30%;
+}
+
+.prawaStopka img {
+    width: 70px;
+    height: 70px;
+}
+
+.lewaStopka {
+    margin-left: 70px;
+    margin-top: 50px;
+}
+
+.text2 {
+    margin-top: 130px;
+    color: grey;
+    clear: both;
+}
+
+.prawySektor {
+    margin-left: 10px;
+}
+
+.srodkowa1 {
+    padding-right: 200px;
+}
+
+.srodkowa2 {
+    padding-right: 100px;
+}
+
+.srodkowa3 {
+    padding-right: 100px;
+}
+#blond1,
+#blond2,
+#blond3,
+#blond4,
+#blond5,
+#blond6 {
+    color: red;
+}
+#PodebranieWycieczkiLogin {
+     background-color: rgb(35, 167, 167);
+    color: white;
+    border: none;
+    width: 200px;
+    height: 50px;
+    border-radius: 20px;
+    transition: 0.1s;
+    transition: 0.1s;
+    margin-left: 1350px;
+}
+#PodebranieWycieczkiLogin:active {
+    scale: calc(0.95);
+}
+.rejestracja {
+    display: none;
+}
+.blondLogowania {
+    width: 500px;
+    height: 50px;
+    background-color: rgb(221, 101, 101);
+    color: white;
+    text-align: center;
+    border-radius: 20px;
+    margin: 15px auto 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
